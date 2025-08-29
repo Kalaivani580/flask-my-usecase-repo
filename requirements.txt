@@ -1,0 +1,8 @@
+flask>=2.2
+python-dotenv
+gspread
+google-auth
+openai
+# If you already use autogen libs in everest_team.py, include them:
+autogen-agentchat
+autogen-ext
